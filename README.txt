@@ -1,17 +1,30 @@
-Sistema de cadastro de clientes em Python
+# Sistema de Cadastro de Clientes
 
-Este projeto foi desenvolvido com o objetivo de praticar programação e construção de sistemas.
+Este projeto é um sistema de cadastro de clientes desenvolvido em Python, com o objetivo de praticar conceitos de programação e construção de sistemas reais.
 
-Funcionalidades:
+## 🚀 Funcionalidades
+
 - Cadastro de clientes
 - Listagem de clientes
 - Busca por ID
 - Atualização de dados
 - Exclusão de clientes
 
-Tecnologias utilizadas:
+## 🛠️ Tecnologias utilizadas
+
 - Python
 - SQLite
 
-Observações:
-Projeto em evolução, com possibilidade de melhorias futuras como interface gráfica e validações.
+## 📂 Estrutura do projeto
+
+- controllers → regras de negócio
+- database → conexão com banco
+- models → estrutura de dados
+- main.py → interface do sistema
+
+## 📌 Observações
+
+Projeto em evolução, com melhorias futuras planejadas como:
+- Interface gráfica
+- Validação de dados
+- Melhor experiência do usuário
